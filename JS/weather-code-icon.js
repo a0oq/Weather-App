@@ -10,20 +10,20 @@ let sunny = ["0"],
 export function weatherCode(weatherCode) {
   weatherCode = weatherCode.toString();
   return sunny.includes(weatherCode)
-    ? "/assets/images/icon-sunny.webp"
+    ? "assets/images/icon-sunny.webp"
     : partlyCloudy.includes(weatherCode)
-      ? "/assets/images/icon-partly-cloudy.webp"
+      ? "assets/images/icon-partly-cloudy.webp"
       : cloudy.includes(weatherCode)
-        ? "/assets/images/icon-overcast.webp"
+        ? "assets/images/icon-overcast.webp"
         : fog.includes(weatherCode)
-          ? "/assets/images/icon-fog.webp"
+          ? "assets/images/icon-fog.webp"
           : drizzle.includes(weatherCode)
-            ? "/assets/images/icon-drizzle.webp"
+            ? "assets/images/icon-drizzle.webp"
             : rain.includes(weatherCode)
-              ? "/assets/images/icon-rain.webp"
+              ? "assets/images/icon-rain.webp"
               : snow.includes(weatherCode)
-                ? "/assets/images/icon-snow.webp"
+                ? "assets/images/icon-snow.webp"
                 : thunderstorm.includes(weatherCode)
-                  ? "/assets/images/icon-storm.webp"
+                  ? "assets/images/icon-storm.webp"
                   : "";
 }

@@ -190,7 +190,7 @@ export async function suggestingLocations() {
 
     span.classList.add("search-prog");
     p.textContent = "Search in progress";
-    img.src = "/assets/images/icon-loading.svg";
+    img.src = "assets/images/icon-loading.svg";
     span.appendChild(img);
     span.appendChild(p);
     listSuggestedCities.appendChild(span);

@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./CSS/main.css" />
+    <link rel="stylesheet" href="./CSS/normalize.css">
+    <title>Weather App</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <img class="logo" src="./assets/images/logo.svg" alt="" />
+        <div class="change-units-btn">
+          <button class="the-btn">
+            <img src="./assets/images/icon-units.svg" alt="" />
+            <span>Units</span>
+            <img src="./assets/images/icon-dropdown.svg" alt="" />
+          </button>
+          <div class="list-units">
+            <button class="quick-switch">Switch To Imperial</button>
+            <div class="temp-units">
+              <span class="list-name">Temperature</span>
+              <div class="units">
+                <button class="active" data-unit="celsius" data-system="metric">Celsius (&deg;C)</button>
+                <button data-unit="fahrenheit" data-system="imperial">Fahrenheit (&deg;F)</button>
+              </div>
+            </div>
+            <hr />
+            <div class="wind-speed-units">
+              <span class="list-name">Wind speed</span>
+              <div class="units">
+                <button class="active" data-unit="kmh" data-system="metric">km/h</button>
+                <button data-unit="mph" data-system="imperial">mph</button>
+              </div>
+            </div>
+            <hr />
+            <div class="precipitation-units">
+              <span class="list-name">Precipitaion</span>
+              <div class="units">
+                <button class="active" data-unit="mm" data-system="metric">Millimeters (mm)</button>
+                <button data-unit="inch" data-system="imperial">Inches (in)</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="api-success">
+        <h2>How's the sky looking today?</h2>
+        <search class="search">
+          <span class="input-span">
+            <img
+              class="search-icon"
+              src="/assets/images/icon-search.svg"
+              alt="" />
+            <input
+              class="search-input"
+              type="search"
+              placeholder="search for a place..."
+          /></span>
+          <button class="search-btn">Search</button>
+          <div class="list-suggested-cities"></div>
+        </search>
+        <div class="weather-container">
+          <div class="current-daily-forecast">
+            <div class="city-temp-info is-loading">
+              <div class="loading-content">
+                <ul class="bullets">
+                  <li></li>
+                  <li></li>
+                  <li></li>
+                </ul>
+                <div>Loading...</div>
+              </div>
+              <div class="real-content">
+                <div class="city-name-date">
+                  <h3>Mousel, Iraq</h3>
+                  <p>Monday, Nov 23, 2026</p>
+                </div>
+                <div class="temp-and-icon">
+                  <img src="./assets/images/icon-sunny.webp" alt="" />
+                  <h2></h2>
+                </div>
+              </div>
+            </div>
+            <div class="FHWP">
+              <div class="FHWP-card">
+                <span class="state-name">Feels Like</span>
+                <span class="state-forecast feels-like">_</span>
+              </div>
+              <div class="FHWP-card">
+                <span class="state-name">Humidity</span>
+                <span class="state-forecast humidity">_</span>
+              </div>
+              <div class="FHWP-card">
+                <span class="state-name">Wind</span>
+                <span class="state-forecast wind">_</span>
+              </div>
+              <div class="FHWP-card">
+                <span class="state-name">Precipitation</span>
+                <span class="state-forecast precipitation">_</span>
+              </div>
+            </div>
+            <div class="daily-forecast">
+              <h4>Daily forecast</h4>
+              <div class="days-container">
+                <div class="day-card is-loading">
+                  <div class="loading-content"></div>
+                  <div class="real-content">
+                    <span class="day-name">Tue</span>
+                    <img src="/assets/images/icon-sunny.webp" alt="" />
+                    <div class="max-min-temp">
+                      <span>20</span>
+                      <span>14</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="day-card is-loading">
+                  <div class="loading-content"></div>
+                  <div class="real-content">
+                    <span class="day-name">Tue</span>
+                    <img src="/assets/images/icon-sunny.webp" alt="" />
+                    <div class="max-min-temp">
+                      <span>20</span>
+                      <span>14</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="day-card is-loading">
+                  <div class="loading-content"></div>
+                  <div class="real-content">
+                    <span class="day-name">Tue</span>
+                    <img src="/assets/images/icon-sunny.webp" alt="" />
+                    <div class="max-min-temp">
+                      <span>20</span>
+                      <span>14</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="day-card is-loading">
+                  <div class="loading-content"></div>
+                  <div class="real-content">
+                    <span class="day-name">Tue</span>
+                    <img src="/assets/images/icon-sunny.webp" alt="" />
+                    <div class="max-min-temp">
+                      <span>20</span>
+                      <span>14</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="day-card is-loading">
+                  <div class="loading-content"></div>
+                  <div class="real-content">
+                    <span class="day-name">Tue</span>
+                    <img src="/assets/images/icon-sunny.webp" alt="" />
+                    <div class="max-min-temp">
+                      <span>20</span>
+                      <span>14</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="day-card is-loading">
+                  <div class="loading-content"></div>
+                  <div class="real-content">
+                    <span class="day-name">Tue</span>
+                    <img src="/assets/images/icon-sunny.webp" alt="" />
+                    <div class="max-min-temp">
+                      <span>20</span>
+                      <span>14</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="day-card is-loading">
+                  <div class="loading-content"></div>
+                  <div class="real-content">
+                    <span class="day-name">Tue</span>
+                    <img src="/assets/images/icon-sunny.webp" alt="" />
+                    <div class="max-min-temp">
+                      <span>20</span>
+                      <span>14</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="hourly-forecast">
+            <div class="select-day-container">
+              <h4>Hourly forecast</h4>
+              <button class="select-day-btn">
+                <span>_</span>
+                <img src="./assets/images/icon-dropdown.svg" alt="" />
+              </button>
+              <div class="list-days"></div>
+            </div>
+            <div class="hour-cards-containers-container">
+              <div class="hour-cards-container">
+                <div class="hour-card is-loading">
+                  <div class="loading-content"></div>
+                  </div>
+                <div class="hour-card is-loading">
+                  <div class="loading-content"></div>
+                  </div>
+                <div class="hour-card is-loading">
+                  <div class="loading-content"></div>
+                  </div>
+                <div class="hour-card is-loading">
+                  <div class="loading-content"></div>
+                  </div>
+                <div class="hour-card is-loading">
+                  <div class="loading-content"></div>
+                  </div>
+                <div class="hour-card is-loading">
+                  <div class="loading-content"></div>
+                  </div>
+                <div class="hour-card is-loading">
+                  <div class="loading-content"></div>
+                  </div>
+                <div class="hour-card is-loading">
+                  <div class="loading-content"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="api-fail">
+      <div class="container">
+        <div class="content">
+          <img src="./assets/images/icon-error.svg" alt="" />
+          <h2>Something went wrong</h2>
+          <p>
+            We couldn't connect to the server (API error).Please try again in a
+            few moments.
+          </p>
+          <button class="retry-btn">
+            <img src="/assets/images/icon-retry.svg" alt="" />
+            <span>Retry</span>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="no-search-result">
+      <h2>No search result found!</h2>
+    </div>
+    <div class="first-login">
+      <img src="/assets/images/overcast-svgrepo-com.svg" alt="">
+      <h2>Welcome to this weather app</h2>
+      <p>Enter the name of a city to see its weather conditions</p>
+    </div>
+    <script type="module" src="/JS/buttons-and-listeners.js"></script>
+  </body>
+</html>

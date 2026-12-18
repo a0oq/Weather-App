@@ -235,7 +235,7 @@ body {
 }
 
 .header .change-units-btn .list-units .units button.active::after {
-  content: url(assets/images/icon-checkmark.svg);
+  content: url(../assets/images/icon-checkmark.svg);
   position: absolute;
   right: 15px;
   top: 50%;
@@ -441,7 +441,7 @@ body {
   align-items: center;
   min-height: 286px;
   padding: 15px;
-  background-image: url(assets/images/bg-today-large.svg);
+  background-image: url(../assets/images/bg-today-large.svg);
   background-size: cover;
   border-radius: 20px;
   margin-bottom: 30px;
@@ -452,7 +452,7 @@ body {
   .weather-container .current-daily-forecast .city-temp-info {
     width: 100%;
     min-height: 286px;
-    background-image: url(assets/images/bg-today-small.svg);
+    background-image: url(../assets/images/bg-today-small.svg);
     flex-direction: column;
   }
 }
